@@ -1,0 +1,4 @@
+# Usado pelo Supabase CLI. O webhook do Mercado Pago não envia JWT do Supabase,
+# por isso a verificação de JWT fica desligada SÓ nele (a segurança vem da assinatura HMAC).
+[functions.mp-webhook]
+verify_jwt = false
